@@ -1,0 +1,42 @@
+
+
+
+User story :
+ User Stories - Projet Superstore BI                                                                      
+    ### US-001 : Analyser les performances par rôle commercial                                         **En tant que** PDG                                                                                          **Je veux** consulter un dashboard qui montre les KPIs filtrés par rôle (PDG/Manager)                        **Afin de** comparer les performances entre les deux segments commerciaux                                                                                                                                                 ### Critères d'acceptation                                                                                 
+  - [ ] Le filtre "Role" dans la barre latérale change les données affichées
+  - [ ] Le chiffre d'affaires change quand je bascule PDG ↔ Manager
+  - [ ] Le profit et la marge sont recalculés pour chaque rôle
+  - [ ] Les graphiques se mettent à jour automatiquement
+
+  ### DoD (Definition of Done)
+  - Tests unitaires validant le filtre role
+  - Endpoint API testé avec role=PDG et role=Manager
+  - Dashboard affiche les différentes valeurs
+  - Aucun emoji dans le code
+
+  ---
+
+  ## US-002 : Évaluer la qualité des données
+  **En tant que** Data Analyst
+  **Je veux** voir un rapport de qualité qui évalue 9 critères (complétude, unicité, validité, etc.)
+  **Afin de** identifier les problèmes potentiels dans le dataset
+
+  ### Critères d'acceptation
+  - [ ] Endpoint `/data/quality` retourne les 9 métriques
+  - [ ] Tab "Qualité" affiche un radar chart avec les scores
+  - [ ] Couleurs visuelles (vert/jaune/rouge) pour interpréter les résultats
+  - [ ] Tableau détaillant la complétude par colonne
+
+  ---
+
+  ## US-003 : Générer un rapport PDF financier par rôle
+  En tant que Manager Commercial
+  Je veux télécharger un rapport PDF comparant PDG vs Manager
+  Afin de* présenter les résultats financiers aux stakeholders
+
+  ### Critères d'acceptation
+  - [ ] Le rapport PDF est généré en < 5 secondes
+  - [ ] Les tableaux affichent CA, Profit, Marge, Commandes
+  - [ ] Les pourcentages de différence sont calculés
+  - [ ] Recommandations commerciales incluses
